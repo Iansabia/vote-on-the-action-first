@@ -1,0 +1,24 @@
+# Downloaded or generated locally. Never commit: dataset content is licensed, models are large.
+data/
+models/
+alpamayo-src/
+adapters/
+*.parquet
+*.pt
+*.safetensors
+*.pkl
+*.npz
+*.npy
+*.jsonl
+*.jpg
+*.jpeg
+*.png
+*.mp4
+.env
+.claude/
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+*.egg-info/

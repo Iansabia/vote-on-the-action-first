@@ -1,0 +1,17 @@
+# Python 3.12. Same pins as the cloud image that made six of the nine sampling runs (rt/modal_app.py in the
+# working repo). The Mac runs used the same torch and transformers versions.
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.1
+accelerate>=1.12.0
+av>=16.0.1
+einops>=0.8.2
+hydra-colorlog>=1.2.0
+hydra-core>=1.3.7
+pandas>=3.0.6
+physical-ai-av==0.2.0
+pillow>=13.0.0
+pyarrow>=26.0.0
+remotezip>=0.12.6
+scipy
+huggingface_hub==0.36.2

@@ -1,0 +1,16 @@
+{
+ "out": "../data/sft/v2_trval",
+ "splits": "train,val",
+ "looks": "0,0.5,1.0",
+ "epochs": 2,
+ "lr": 0.0001,
+ "rank": 32,
+ "alpha": 64,
+ "accum": 8,
+ "warmup": 20,
+ "val": 100,
+ "limit": 0,
+ "seed": 0,
+ "workers": 3,
+ "procs": false
+}
